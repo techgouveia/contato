@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Nome da Loja
+TEL;TYPE=WORK,VOICE:(11) 99999-9999
+EMAIL:contato@loja.com
+ORG:Nome da Empresa
+TITLE:Vendas
+URL:https://www.loja.com
+END:VCARD
